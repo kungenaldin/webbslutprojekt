@@ -27,9 +27,19 @@ a{
 a:hover{
     background-color: hsl(24, 100%, 65%);
     border-radius: 10px;
-    padding: 5px;
-    font-size: 26px;
+    font-size: 25px;
 }
+h1{
+    font-family: "Sekuya", system-ui;
+    font-weight: 400;
+    font-style: none;
+}
+.sekuya-regular {
+  font-family: "Sekuya", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
 footer{
     text-align: center;
     background-color: hsl(39, 100%, 70%);
@@ -124,16 +134,20 @@ select {
     width: 100%;
 }
 input[type="radio"] + label{
-    margin-right: 10px;
+    margin-right: 30px;
 }
 input[type="checkbox"]:checked{
     accent-color: orange;
 }
+input[type="checkbox"]{
+    max-width: 10%;
+}
 button{
     padding: 10px;
-    background: black;
+    background: hsl(0, 0%, 50%);
     border: none;
     cursor: pointer;
+    font-size:larger
 }
 button:hover{
     background: hsl(0, 0%, 20%);

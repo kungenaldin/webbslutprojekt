@@ -3,9 +3,10 @@
     <head>
         <meta charset="utf-8">
         <link href="style.css" rel="stylesheet">
-        <script defer src="script.js"></script>
+        <script src="script.js"></script>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Overwatch Fansite</title>
+        <link href="https://fonts.googleapis.com/css2?family=Sekuya&display=swap" rel="stylesheet">
     </head>
     <body>
         <header>
@@ -40,18 +41,17 @@
                     <option>NA</option>
                     <option>Asia</option>
                 </select>
-                <p>Main Role:</p>
-                <input type="radio" name="role" id="tank">
-                <label for="tank">Tank</label>
-                <input type="radio" name="role" id="dps">
-                <label for="dps">DPS</label>
-                <input type="radio" name="role" id="support">
-                <label for="support">Support</label>
+                <label for="role">Select your main role</label>
+                <select name="role" size="1" id="role">
+                    <option value="tank">Tank</option>
+                    <option value="dps">DPS</option>
+                    <option value="support">Support</option>
+                </select>
                 <p>Goals:</p>
-                <input type="checkbox" id="rank">
                 <label for="rank">Rank up</label>
-                <input type="checkbox" id="aim">
+                <input type="checkbox" id="rank">
                 <label for="aim">Improve Aim</label>
+                <input type="checkbox" id="aim">
                 <label>Additional Info</label>
                 <textarea rows="4"></textarea>
                 <button type="submit">Submit</button>
