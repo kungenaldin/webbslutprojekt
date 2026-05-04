@@ -14,10 +14,10 @@
         </header>
         <nav>
             <ul>
-                <li><a href="sida2.html">INFO</a></li>
-                <li><a href="sida3.html">CONTENT CREATORS</a></li>
-                <li><a href="sida4.html">HOW TO IMPROVE</a></li>
-                <li><a href="sida5.html">SIGN UP FOR COACHING</a></li>
+                <li class="hej"><a href="sida2.html">INFO</a></li>
+                <li class="hej"><a href="sida3.html">CONTENT CREATORS</a></li>
+                <li class="hej"><a href="sida4.html">HOW TO IMPROVE</a></li>
+                <li class="hej"><a href="sida5.html">SIGN UP FOR COACHING</a></li>
             </ul>
         </nav>
         <main class="items">
@@ -30,11 +30,17 @@
                 <label>Phone</label>
                 <input type="tel">
                 <label>Age</label>
+                <br>
                 <input type="number" min="10" max="100">
+                <br>
                 <label>Start Date</label>
+                <br>
                 <input type="date">
+                <br>
                 <label>Skil Level</label>
+                <br>
                 <input type="range" min="1" max="10">
+                <br>
                 <label>Region</label>
                 <select>
                     <option>EU</option>
@@ -48,13 +54,18 @@
                     <option value="support">Support</option>
                 </select>
                 <p>Goals:</p>
-                <label for="rank">Rank up</label>
+                <label class="form" for="rank">Rank up</label>
                 <input type="checkbox" id="rank">
+                <br>
                 <label for="aim">Improve Aim</label>
                 <input type="checkbox" id="aim">
+                <br>
                 <label>Additional Info</label>
+                <br>
                 <textarea rows="4"></textarea>
+                <br>
                 <button type="submit">Submit</button>
+                <br>
                 <p id="message"></p>
             </form>
         </main>

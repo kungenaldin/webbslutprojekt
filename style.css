@@ -23,16 +23,32 @@ li{
 a{
     text-decoration: none;
     color: black;
+    
 }
-a:hover{
-    background-color: hsl(24, 100%, 65%);
+.hej:hover{
     border-radius: 10px;
-    font-size: 25px;
+    font-size: 30px;
+    animation-name: zoom;
+    animation-duration: 1s;
+    background-color: hsl(27, 100%, 61%)
+}
+@keyframes zoom {
+  from {background-color: hsl(39, 100%, 70%); font-size: 25px;}
+  to {background-color: hsl(27, 100%, 61%); font-size: 30px;}
+}
+@keyframes roll {
+    from {transform: rotate(360deg); left: 100%;}
+    to   {transform: rotate(0deg); left: 0px;}
+}
+header{
+    animation-name: roll;
+    animation-duration: 2s;
+    position: relative;
+    max-width: 5%;
 }
 h1{
     font-family: "Sekuya", system-ui;
     font-weight: 400;
-    font-style: none;
 }
 .sekuya-regular {
   font-family: "Sekuya", system-ui;
@@ -120,7 +136,6 @@ form{
     width: 70%;
     padding: 25px;
     border: 1px solid rgb(179, 179, 179);
-    display: grid;
     gap: 15px  ;
 }
 input:focus{
@@ -147,10 +162,27 @@ button{
     background: hsl(0, 0%, 50%);
     border: none;
     cursor: pointer;
-    font-size:larger
+    font-size:larger;
+    width:100%;
+    height: 20%;
 }
 button:hover{
-    background: hsl(0, 0%, 20%);
+    background: hsl(0, 0%, 25%);
+}
+.form{
+    max-width: 10%;
+}
+label{
+    margin-top: 1%;
+    margin-bottom: 1%;
+}
+input{
+    margin-top: 1%;
+    margin-bottom: 1%;
+}
+textarea{
+    margin-top: 1%;
+    margin-bottom: 1%;
 }
 @media (max-width: 600px){
     .container{
@@ -163,7 +195,7 @@ button:hover{
         height: 150px;
     }
     li{
-        font-size: medium;
+        font-size: 17px;
         padding: 0;
     }
     .box{
@@ -176,4 +208,15 @@ button:hover{
         flex-direction: column;
         gap: 10px;
     }
-}
+    @keyframes zoom {
+  from {background-color: hsl(39, 100%, 70%); font-size: 17px;}
+  to {background-color: hsl(24, 100%, 65%); font-size: 20px;}
+    }
+    .hej:hover{
+        font-size: 20px;
+        background-color: hsl(24, 100%, 65%)
+    }
+    a>img{
+        max-height:100px;
+    }
+    }
