@@ -26,15 +26,15 @@ a{
     
 }
 .hej:hover{
+    transform: scale(1.1);
     border-radius: 10px;
-    font-size: 30px;
     animation-name: zoom;
     animation-duration: 1s;
     background-color: hsl(27, 100%, 61%)
 }
 @keyframes zoom {
-  from {background-color: hsl(39, 100%, 70%); font-size: 25px;}
-  to {background-color: hsl(27, 100%, 61%); font-size: 30px;}
+    from {background-color: hsl(39, 100%, 70%); transform: scale(1);}
+    to {background-color: hsl(27, 100%, 61%); transform: scale(1.1);}
 }
 @keyframes roll {
     from {transform: rotate(360deg); left: 100%;}
@@ -51,9 +51,9 @@ h1{
     font-weight: 400;
 }
 .sekuya-regular {
-  font-family: "Sekuya", system-ui;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Sekuya", system-ui;
+    font-weight: 400;
+    font-style: normal;
 }
 
 footer{
@@ -208,15 +208,7 @@ textarea{
         flex-direction: column;
         gap: 10px;
     }
-    @keyframes zoom {
-  from {background-color: hsl(39, 100%, 70%); font-size: 17px;}
-  to {background-color: hsl(24, 100%, 65%); font-size: 20px;}
-    }
-    .hej:hover{
-        font-size: 20px;
-        background-color: hsl(24, 100%, 65%)
-    }
     a>img{
         max-height:100px;
     }
-    }
+}
